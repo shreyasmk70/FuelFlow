@@ -1,5 +1,5 @@
 .table-container {
-  background: var(--card-bg);
+  background: var(--bg-card);
   border-radius: 12px;
   box-shadow: var(--shadow);
   overflow-x: auto;
@@ -12,7 +12,7 @@
 }
 
 .data-table thead th {
-  background: #f1f5f9;
+  background: var(--bg-tertiary);
   padding: 12px 16px;
   text-align: left;
   font-weight: 600;
@@ -28,7 +28,7 @@
   padding: 12px 16px;
   border-bottom: 1px solid var(--border);
   font-size: 14px;
-  color: var(--text);
+  color: var(--text-primary);
   max-width: 200px;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -40,7 +40,8 @@
 }
 
 .data-table tbody tr:hover {
-  background: #f8fafc;
+  background: var(--bg-glass-hover);
+  color: var(--text-primary);
 }
 
 .data-table tbody tr:last-child td {
@@ -52,7 +53,7 @@
   text-align: center !important;
   position: sticky;
   right: 0;
-  background: #f1f5f9;
+  background: var(--bg-tertiary);
   z-index: 1;
 }
 
@@ -61,12 +62,12 @@
   text-align: center !important;
   position: sticky;
   right: 0;
-  background: #ffffff;
+  background: var(--bg-card-solid);
   z-index: 1;
 }
 
 .data-table tbody tr:hover .actions-cell {
-  background: #f8fafc;
+  background: var(--bg-glass-hover);
 }
 
 .btn-edit {
@@ -105,7 +106,7 @@
   font-size: 13px;
   color: var(--text-muted);
   border-top: 1px solid var(--border);
-  background: #fafbfc;
+  background: var(--bg-tertiary);
 }
 
 @media (max-width: 768px) {

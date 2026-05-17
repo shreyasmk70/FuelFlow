@@ -6,7 +6,7 @@
 }
 
 .login-card {
-  background: var(--card-bg);
+  background: var(--bg-card);
   border-radius: 16px;
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
   border: 1px solid var(--border);
@@ -30,7 +30,7 @@
 .login-card h1 {
   font-size: 24px;
   font-weight: 700;
-  color: var(--text);
+  color: var(--text-primary);
   margin-bottom: 6px;
 }
 
@@ -63,7 +63,7 @@
   display: block;
   font-size: 13px;
   font-weight: 500;
-  color: var(--text);
+  color: var(--text-primary);
   margin-bottom: 6px;
 }
 
@@ -73,7 +73,8 @@
   border: 1px solid var(--border);
   border-radius: 8px;
   font-size: 14px;
-  color: var(--text);
+  background: var(--bg-input);
+  color: var(--text-primary);
   outline: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
